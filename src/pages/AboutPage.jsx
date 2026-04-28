@@ -5,19 +5,19 @@ const testimonials = [
     name: "Alysha Myers",
     location: "Miami, USA",
     image: "/images/person1.jpg",
-    quote: "The new EgyTour experience feels much more trustworthy because I can actually search, filter, and save places."
+    quote: "EgyTour helped me move from broad ideas to a real Egypt plan with places I genuinely wanted to see."
   },
   {
     name: "James Fisher",
     location: "New York, USA",
     image: "/images/person2.jpg",
-    quote: "I used to bounce between static pages. Now the app feels like a real product with clear detail pages and better decisions."
+    quote: "I loved having iconic landmarks, restaurants, and hotel options gathered in one elegant guide."
   },
   {
     name: "Jacob Webb",
     location: "Athens, Greece",
     image: "/images/person3.jpg",
-    quote: "The saved favorites and map view made trip planning around Luxor and Aswan far easier."
+    quote: "Planning around Luxor and Aswan felt much easier once I could compare stays, dining, and must-see sights together."
   }
 ];
 
@@ -28,12 +28,10 @@ function AboutPage() {
     <div className="container page-stack page-section">
       <section className="about-hero">
         <div>
-          <span className="eyebrow">About the refactor</span>
-          <h1>From static tourism template to scalable React application.</h1>
+          <span className="eyebrow">About EgyTour</span>
+          <h1>Your guide to unforgettable travel experiences across Egypt.</h1>
           <p>
-            The project now uses structured collections, reusable providers, route-driven pages,
-            and dynamic filtering so it can grow into a production product instead of staying a
-            one-off UI showcase.
+            EgyTour brings together Egypt's legendary landmarks, trusted hotel stays, and memorable local dining so travelers can explore with more confidence and inspiration.
           </p>
         </div>
         <img src="/images/cover-img-5.jpg" alt="EgyTour team story" />
@@ -56,16 +54,16 @@ function AboutPage() {
 
       <section className="about-grid">
         <article className="about-card">
-          <h2>Architecture improvements</h2>
-          <p>Centralized API service, feature-focused folders, custom hooks, and Context API state.</p>
+          <h2>Historic wonders</h2>
+          <p>Explore famous destinations like the Giza Pyramids, Karnak Temple, Abu Simbel, and other essential Egypt experiences.</p>
         </article>
         <article className="about-card">
-          <h2>User experience upgrades</h2>
-          <p>Loading states, error handling, responsive layouts, feedback banners, protected routes, and map context.</p>
+          <h2>Local flavor</h2>
+          <p>Discover restaurants that bring Egyptian hospitality, regional cuisine, and memorable settings into every stop on your trip.</p>
         </article>
         <article className="about-card">
-          <h2>Future-ready foundation</h2>
-          <p>json-server endpoints, reusable components, and normalized content make backend migration much easier later.</p>
+          <h2>Comfortable stays</h2>
+          <p>Compare city hotels, Red Sea resorts, and Nile-side escapes that match both short visits and longer journeys.</p>
         </article>
       </section>
 
@@ -73,7 +71,7 @@ function AboutPage() {
         <div className="section-header">
           <div>
             <span className="eyebrow">Traveler feedback</span>
-            <h2>Why the refactor matters</h2>
+            <h2>Why travelers choose EgyTour</h2>
           </div>
         </div>
 

@@ -46,8 +46,8 @@ function HomePage() {
     <div className="page-stack">
       <HeroSection
         eyebrow="Egypt travel platform"
-        title="A scalable discovery experience for places, restaurants, and hotels across Egypt."
-        description="EgyTour is now powered by structured data, route-based pages, local persistence, and reusable state so the product can grow beyond a static UI."
+        title="Discover the best of Egypt through iconic places, standout restaurants, and comfortable stays."
+        description="From the pyramids of Giza to Nile-side dining in Aswan, EgyTour helps you explore the country's most memorable travel experiences in one place."
         image="/images/img_bg_1.jpg"
         actions={
           <>
@@ -63,15 +63,15 @@ function HomePage() {
         <div className="stat-strip">
           <div>
             <strong>{catalog.length}</strong>
-            <span>Dynamic listings</span>
+            <span>Handpicked stops</span>
           </div>
           <div>
             <strong>3</strong>
-            <span>Content types</span>
+            <span>Travel categories</span>
           </div>
           <div>
-            <strong>Local</strong>
-            <span>Favorites & auth persistence</span>
+            <strong>Easy</strong>
+            <span>Trip planning</span>
           </div>
         </div>
       </HeroSection>
@@ -85,7 +85,7 @@ function HomePage() {
               <span className="eyebrow">Featured picks</span>
               <h2>High-impact destinations and stays</h2>
             </div>
-            <p>These curated highlights mirror the old homepage spotlight, but they now come from dynamic collections.</p>
+            <p>Start with a few of the places travelers return to again and again across Egypt.</p>
           </div>
 
           <ItemGrid items={featuredItems} isFavorite={isFavorite} onToggleFavorite={handleFavorite} />
@@ -106,7 +106,7 @@ function HomePage() {
               <span className="eyebrow">Discovery results</span>
               <h2>{filteredItems.length} matching experiences</h2>
             </div>
-            <p>Search by name and narrow the catalog by location or category without leaving the page.</p>
+            <p>Browse attractions, restaurants, and hotels that fit your destination and travel style.</p>
           </div>
 
           {filteredItems.length ? (

@@ -48,17 +48,16 @@ function LoginPage() {
           <span className="eyebrow">Simple authentication</span>
           <h1>Sign in to save favorites and personalize your trip planning.</h1>
           <p>
-            This lightweight auth flow stores session state in localStorage so saved places
-            persist across reloads without adding backend complexity yet.
+            Keep your must-see landmarks, favorite restaurants, and ideal hotel options together while planning your next Egypt journey.
           </p>
           <div className="auth-page__tips">
             <div>
-              <strong>Demo-friendly</strong>
-              <span>Any valid email and password with 6+ characters will work.</span>
+              <strong>Save your picks</strong>
+              <span>Build a personal shortlist for Cairo, Luxor, Aswan, Alexandria, and beyond.</span>
             </div>
             <div>
-              <strong>Protected routes</strong>
-              <span>The favorites page requires a signed-in session.</span>
+              <strong>Plan with clarity</strong>
+              <span>Return to your saved places anytime and continue shaping your itinerary.</span>
             </div>
           </div>
         </section>

@@ -5,19 +5,18 @@ function Footer() {
         <div>
           <h3>EgyTour</h3>
           <p>
-            A production-ready tourism experience for discovering Egypt's attractions,
-            restaurants, and hotels from one dynamic interface.
+            Discover Egypt through unforgettable landmarks, trusted stays, and memorable dining experiences from Cairo to Aswan.
           </p>
         </div>
 
         <div>
-          <h4>What changed</h4>
-          <p>React architecture, routing, local persistence, centralized API access, and scalable data modeling.</p>
+          <h4>Explore</h4>
+          <p>Find ancient wonders, coastal escapes, city hotels, and local restaurants matched to the kind of trip you want.</p>
         </div>
 
         <div>
-          <h4>Experience</h4>
-          <p>Search by name, filter by location and category, save favorites, and explore detailed place pages with map context.</p>
+          <h4>Plan your trip</h4>
+          <p>Save favorite places, compare destinations, and build a smoother Egypt itinerary with one clear guide.</p>
         </div>
       </div>
     </footer>

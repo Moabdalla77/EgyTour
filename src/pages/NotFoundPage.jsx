@@ -6,7 +6,7 @@ function NotFoundPage() {
     <div className="container page-stack page-section">
       <EmptyState
         title="Page not found"
-        description="The page you're looking for does not exist in the current app routes."
+        description="The page you're looking for is not available right now. You can continue exploring Egypt from the home page."
         action={
           <Link to="/" className="button button--primary">
             Return home

@@ -19,7 +19,7 @@ function Header() {
           <span className="brand-mark__badge">EG</span>
           <span>
             <strong>EgyTour</strong>
-            <small>Discover Egypt dynamically</small>
+            <small>Curated stays, dining, and wonders</small>
           </span>
         </Link>
 

@@ -32,7 +32,7 @@ function FavoritesPage() {
 
       <FeedbackBanner
         tone="info"
-        message={favoriteItems.length ? "Favorites are stored in localStorage per signed-in user." : ""}
+        message={favoriteItems.length ? "Your saved list makes it easy to compare the places you want to visit next." : ""}
       />
 
       {favoriteItems.length ? (
