@@ -1,4 +1,5 @@
 import { NavLink, Link } from "react-router-dom";
+import BrandLogo from "./BrandLogo";
 import { useAuth } from "../hooks/useAuth";
 import { useFavorites } from "../hooks/useFavorites";
 
@@ -15,13 +16,7 @@ function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link to="/" className="brand-mark">
-          <span className="brand-mark__badge">EG</span>
-          <span>
-            <strong>EgyTour</strong>
-            <small>Curated stays, dining, and wonders</small>
-          </span>
-        </Link>
+        <BrandLogo />
 
         <nav className="site-nav" aria-label="Primary">
           {navItems.map((item) => (

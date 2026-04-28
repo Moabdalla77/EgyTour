@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import EmptyState from "../components/EmptyState";
 import ErrorState from "../components/ErrorState";
 import FeedbackBanner from "../components/FeedbackBanner";
-import HeroSection from "../components/HeroSection";
 import ItemGrid from "../components/ItemGrid";
 import LoadingState from "../components/LoadingState";
 import SearchFilters from "../components/SearchFilters";
@@ -25,6 +24,9 @@ function HomePage() {
     catalog
   } = usePlaces();
   const { isFavorite, toggleFavorite } = useFavorites();
+  const heroHighlights = featuredItems.slice(0, 3);
+  const spotlightItem = featuredItems[0];
+  const supportingItems = featuredItems.slice(1, 3);
 
   function handleFavorite(item) {
     const result = toggleFavorite(item);
@@ -44,40 +46,95 @@ function HomePage() {
 
   return (
     <div className="page-stack">
-      <HeroSection
-        eyebrow="Egypt travel platform"
-        title="Discover the best of Egypt through iconic places, standout restaurants, and comfortable stays."
-        description="From the pyramids of Giza to Nile-side dining in Aswan, EgyTour helps you explore the country's most memorable travel experiences in one place."
-        image="/images/img_bg_1.jpg"
-        actions={
-          <>
-            <Link to="/favorites" className="button button--primary">
-              View favorites
-            </Link>
-            <a href="#discover" className="button button--ghost">
-              Explore catalog
-            </a>
-          </>
-        }
-      >
-        <div className="stat-strip">
-          <div>
-            <strong>{catalog.length}</strong>
-            <span>Handpicked stops</span>
+      <section className="home-hero">
+        <img
+          className="home-hero__backdrop"
+          src={spotlightItem?.image || "/images/img_bg_1.jpg"}
+          alt={spotlightItem?.name || "Egypt travel spotlight"}
+        />
+        <div className="home-hero__veil" />
+
+        <div className="container home-hero__inner">
+          <div className="home-hero__centerpiece">
+            <span className="eyebrow">Welcome to EgyTour</span>
+            <h1>See Egypt in a more cinematic way, from ancient icons to refined stays.</h1>
+            <p>
+              Discover landmark experiences, memorable dining, and beautiful places to stay,
+              all arranged to help your next Egypt journey feel richer from the very first stop.
+            </p>
+
+            <div className="home-hero__actions">
+              <a href="#discover" className="button button--primary">
+                Start exploring
+              </a>
+              <Link to="/favorites" className="button button--ghost">
+                Saved places
+              </Link>
+            </div>
           </div>
-          <div>
-            <strong>3</strong>
-            <span>Travel categories</span>
-          </div>
-          <div>
-            <strong>Easy</strong>
-            <span>Trip planning</span>
+
+          <div className="home-hero__panel">
+            <article className="home-hero__featured-note">
+              <span className="eyebrow">Featured destination</span>
+              <h2>{spotlightItem?.name || "Giza Pyramids Complex"}</h2>
+              <p>{spotlightItem?.shortDescription || "Egypt's most iconic archaeological wonder."}</p>
+            </article>
+
+            <div className="home-hero__highlights">
+              <div className="home-hero__highlight">
+                <strong>{catalog.length}</strong>
+                <span>Curated travel picks</span>
+              </div>
+              <div className="home-hero__highlight">
+                <strong>Giza to Aswan</strong>
+                <span>Ideas across Egypt's iconic routes</span>
+              </div>
+              <div className="home-hero__highlight">
+                <strong>Stay. Taste. Explore.</strong>
+                <span>Everything you need to shape a smoother trip</span>
+              </div>
+            </div>
+
+            <div className="home-hero__mini-grid">
+              {supportingItems.map((item) => (
+                <article key={item.id} className="home-hero__mini-card">
+                  <img src={item.image} alt={item.name} />
+                  <div>
+                    <span>{item.categoryLabel}</span>
+                    <strong>{item.name}</strong>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
-      </HeroSection>
+      </section>
 
       <div className="container">
         <FeedbackBanner tone={feedback.tone} message={feedback.message} />
+
+        <section className="welcome-section">
+          <div className="welcome-section__intro">
+            <span className="eyebrow">A more elegant way to begin</span>
+            <h2>Choose the mood of your Egypt trip first, then follow the places that match it.</h2>
+            <p>
+              Whether you imagine sunrise over ancient stone, a quiet luxury stay by the Nile, or
+              a long meal after a day of exploring, EgyTour helps you move through Egypt with a
+              clearer sense of direction and style.
+            </p>
+          </div>
+
+          <div className="welcome-section__cards">
+            {heroHighlights.map((item) => (
+              <article key={item.id} className="welcome-section__card">
+                <span>{item.categoryLabel}</span>
+                <h3>{item.name}</h3>
+                <p>{item.shortDescription}</p>
+                <strong>{item.location}</strong>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <section className="section-block">
           <div className="section-header">
